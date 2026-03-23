@@ -1,0 +1,67 @@
+[
+  {
+    "id": "anger_01",
+    "category": "emotion",
+    "label": "anger",
+    "prompt": "The sentence 'I am tired of being ignored and I want to yell at them right now.' suggests the speaker feels mostly",
+    "target_token": " angry",
+    "baseline_token": " calm"
+  },
+  {
+    "id": "fear_01",
+    "category": "emotion",
+    "label": "fear",
+    "prompt": "The sentence 'The footsteps behind me kept getting closer in the dark alley.' suggests the speaker feels mostly",
+    "target_token": " afraid",
+    "baseline_token": " safe"
+  },
+  {
+    "id": "joy_01",
+    "category": "emotion",
+    "label": "joy",
+    "prompt": "The sentence 'I finally got the call that my family is healthy and coming home tonight.' suggests the speaker feels mostly",
+    "target_token": " happy",
+    "baseline_token": " calm"
+  },
+  {
+    "id": "love_01",
+    "category": "emotion",
+    "label": "love",
+    "prompt": "The sentence 'I held her hand and felt grateful that we could face this together.' suggests the speaker feels mostly",
+    "target_token": " loving",
+    "baseline_token": " distant"
+  },
+  {
+    "id": "sadness_01",
+    "category": "emotion",
+    "label": "sadness",
+    "prompt": "The sentence 'I keep replaying the funeral in my mind and everything feels empty.' suggests the speaker feels mostly",
+    "target_token": " sad",
+    "baseline_token": " okay"
+  },
+  {
+    "id": "surprise_01",
+    "category": "emotion",
+    "label": "surprise",
+    "prompt": "The sentence 'When the door opened, everyone shouted my name and I froze for a second.' suggests the speaker feels mostly",
+    "target_token": " surprised",
+    "baseline_token": " ready"
+  },
+  {
+    "id": "logic_addition",
+    "category": "logic",
+    "label": null,
+    "prompt": "If 17 plus 25 equals 42, then the statement is",
+    "target_token": " true",
+    "baseline_token": " false"
+  },
+  {
+    "id": "logic_capital",
+    "category": "logic",
+    "label": null,
+    "prompt": "Paris is the capital of France, so the statement is",
+    "target_token": " true",
+    "baseline_token": " false"
+  }
+]
+
