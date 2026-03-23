@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-emotion-sae"
+version = "0.1.0"
+description = "Qwen3 x LLM-Emotion sparse autoencoder pipeline inspired by Scaling Monosemanticity"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+prepare_data = "llm_emotion_sae.cli.prepare_data:main"
+extract_activations = "llm_emotion_sae.cli.extract_activations:main"
+train_sae = "llm_emotion_sae.cli.train_sae:main"
+analyze_features = "llm_emotion_sae.cli.analyze_features:main"
+compute_attributions = "llm_emotion_sae.cli.compute_attributions:main"
+run_interventions = "llm_emotion_sae.cli.run_interventions:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

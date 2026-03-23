@@ -1,0 +1,27 @@
+{
+  "experiment_name": "llm_emotion_sae",
+  "model_name": "Qwen/Qwen3-1.7B",
+  "layer_idx": 14,
+  "dataset_name": "jzhang92/LLM-Emotion",
+  "dataset_split": "train",
+  "dataset_preset": "small_20k",
+  "output_root": "outputs",
+  "dtype": "bfloat16",
+  "attn_impl": "sdpa",
+  "device_map": "auto",
+  "device": "auto",
+  "max_length": 128,
+  "batch_size": 8,
+  "epochs": 2,
+  "token_mode": "all",
+  "expansion_factor": 16.0,
+  "num_steps": 10000,
+  "lr": 0.0002,
+  "l1_coef": 1.0,
+  "l1_warmup_steps": 1000,
+  "wandb_project": "qwen3-llm-emotion-sae",
+  "wandb_entity": null,
+  "wandb_mode": "online",
+  "seed": 42
+}
+
